@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi 👋 I'm Oshadha Neminda
 
-<!--
-**Oshadha-Neminda/Oshadha-Neminda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Information Technology Undergraduate
 
-Here are some ideas to get you started:
+💻 Currently learning
+- Python
+- Java
+- Git & GitHub
+- Data Structures
+- Object-Oriented Programming
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Interested in
+- Artificial Intelligence
+- Cybersecurity
+- Software Development
+
+📚 Currently building projects and improving my programming skills.
+
+📫 Connect with me on LinkedIn.
